@@ -53,6 +53,9 @@ ZSH_AUTOSUGGEST_IGNORE_WIDGETS=(
     zeno-\*
 )
 
+# The default fg=8 is invisible: Ghostty's palette 8 is #000000, the same as the background
+ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=#686868'
+
 eval "$(sheldon source)"
 
 
