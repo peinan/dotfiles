@@ -33,15 +33,15 @@ macos-titlebar-style = hidden
 macos-titlebar-proxy-icon = hidden
 
 # font
-font-size = 20
+font-size = 19
 font-family = Kusunoki Mono
 alpha-blending = linear
 
 # background
-foreground = #cccccc
+foreground = #eeeeee
 selection-background = #515151
 selection-foreground = #cccccc
-background = #2d2d2d
+background = #000000
 # background-opacity = 0.8  # use file to control
 # background-blur-radius = 35
 # background-opacity = 0.6
