@@ -19,8 +19,15 @@ $directory
 """
 
 [character]
-error_symbol = '[](red) '
-success_symbol = '[](green) '
+# Keep both spaces in the ghost's color so T3 Code can draw it at its full width.
+# The second space is thin so the glyph and padding fit in the same three cells.
+format = "$symbol"
+error_symbol = "[ \u2009](red)"
+success_symbol = "[ \u2009](green)"
+vimcmd_symbol = '[❮](bold green) '
+vimcmd_visual_symbol = '[❮](bold yellow) '
+vimcmd_replace_symbol = '[❮](bold purple) '
+vimcmd_replace_one_symbol = '[❮](bold purple) '
 
 [os]
 disabled = false
